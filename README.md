@@ -4,7 +4,7 @@ Kolnes Studio · T.KOLNES HOLDING AS · Connect IQ · 1.0.0
 
 ## English · Privacy policy
 
-The watch face uses your watch’s local date, time, language and time format. It stores your habit selection, any custom habit name, check-ins and streaks locally on the watch.
+The watch face uses your watch’s local date, time, language and time format. It stores your habit selection, any custom habit name, check-ins and streaks locally on the watch. The watch uses your reminder preference and selected time locally to display the reminder.
 
 If you select the step goal, the watch face compares your steps with your daily goal and uses available history from Garmin ActivityMonitor on the watch. It stores only whether you met the goal, not step counts or goal values.
 
@@ -18,7 +18,7 @@ Garmin handles the store, purchases and settings sync under its own privacy poli
 
 ## Norsk · Personvern
 
-Urskiven bruker klokkens lokale dato, tid, språk og tidsformat. Den lagrer vanevalg, eventuelt eget navn på vanen, registreringer og rekker lokalt på klokken.
+Urskiven bruker klokkens lokale dato, tid, språk og tidsformat. Den lagrer vanevalg, eventuelt eget navn på vanen, registreringer og rekker lokalt på klokken. Klokken bruker valget ditt og klokkeslettet lokalt for å vise påminnelsen.
 
 Velger du skrittmålet, sammenligner urskiven skritt med dagens mål og bruker tilgjengelig historikk fra Garmin ActivityMonitor på klokken. Den lagrer bare om målet ble nådd, ikke skrittall eller målverdier.
 
@@ -32,7 +32,7 @@ Garmin håndterer butikk, kjøp og synkronisering av innstillinger etter sine eg
 
 ## Deutsch · Datenschutz
 
-Das Zifferblatt nutzt das lokale Datum, die Uhrzeit, die Sprache und das Zeitformat der Uhr. Es speichert die gewählte Gewohnheit, einen gegebenenfalls selbst vergebenen Namen, Einträge und Serien lokal auf der Uhr.
+Das Zifferblatt nutzt das lokale Datum, die Uhrzeit, die Sprache und das Zeitformat der Uhr. Es speichert die gewählte Gewohnheit, einen gegebenenfalls selbst vergebenen Namen, Einträge und Serien lokal auf der Uhr. Die Uhr nutzt deine Einstellung und die gewählte Uhrzeit lokal, um die Erinnerung anzuzeigen.
 
 Wenn du das Schrittziel wählst, vergleicht das Zifferblatt deine Schrittzahl mit dem Tagesziel und nutzt den verfügbaren Verlauf von Garmin ActivityMonitor auf der Uhr. Es speichert nur, ob du das Ziel erreicht hast. Schrittzahlen und Zielwerte werden nicht gespeichert.
 
@@ -46,7 +46,7 @@ Für den Store, Einkäufe und die Synchronisierung der Einstellungen gelten die 
 
 ## Français · Confidentialité
 
-Le cadran utilise la date et l’heure locales, la langue et le format horaire de la montre. Il conserve sur la montre l’habitude choisie, son éventuel nom personnalisé, les validations et les séries.
+Le cadran utilise la date et l’heure locales, la langue et le format horaire de la montre. Il conserve sur la montre l’habitude choisie, son éventuel nom personnalisé, les validations et les séries. La montre utilise vos réglages et l’heure choisie pour afficher le rappel localement.
 
 Si vous choisissez l’objectif de pas, le cadran compare votre nombre de pas à l’objectif du jour et consulte l’historique disponible sur la montre via Garmin ActivityMonitor. Il enregistre uniquement si l’objectif est atteint. Il ne conserve ni le nombre de pas ni la valeur de l’objectif.
 
@@ -60,7 +60,7 @@ Garmin gère la boutique, les achats et la synchronisation des réglages selon s
 
 ## Español · Privacidad
 
-La esfera utiliza la fecha y la hora locales, el idioma y el formato horario del reloj. Guarda en el reloj el hábito elegido, el nombre personalizado si lo hay, los registros diarios y las rachas.
+La esfera utiliza la fecha y la hora locales, el idioma y el formato horario del reloj. Guarda en el reloj el hábito elegido, el nombre personalizado si lo hay, los registros diarios y las rachas. El reloj usa tus preferencias y la hora elegida para mostrar el recordatorio de forma local.
 
 Si eliges el objetivo de pasos, la esfera compara tus pasos con el objetivo del día y consulta el historial disponible en el reloj a través de Garmin ActivityMonitor. Solo guarda si has alcanzado el objetivo. No conserva el número de pasos ni el valor del objetivo.
 
@@ -74,7 +74,7 @@ Garmin gestiona la tienda, las compras y la sincronización de ajustes según su
 
 ## Italiano · Privacy
 
-Il quadrante usa la data e l’ora locali, la lingua e il formato orario dell’orologio. Salva sull’orologio l’abitudine scelta, l’eventuale nome personalizzato, le registrazioni giornaliere e le serie.
+Il quadrante usa la data e l’ora locali, la lingua e il formato orario dell’orologio. Salva sull’orologio l’abitudine scelta, l’eventuale nome personalizzato, le registrazioni giornaliere e le serie. L’orologio usa le tue preferenze e l’ora scelta per mostrare il promemoria in locale.
 
 Se scegli l’obiettivo di passi, il quadrante confronta i passi con l’obiettivo giornaliero e consulta la cronologia disponibile sull’orologio tramite Garmin ActivityMonitor. Salva solo l’esito, senza conservare il numero di passi o il valore dell’obiettivo.
 
