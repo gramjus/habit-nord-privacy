@@ -4,7 +4,7 @@ Kolnes Studio · T.KOLNES HOLDING AS · Garmin Connect IQ
 
 ## English · Privacy policy
 
-Health Essentials reads data on your watch to display the time, date and available measurements. These may include recent heart rate, seven-day average resting heart rate, stress, Body Battery, step count and your latest available sleep score. The readings depend on the watch, the available data and your selected view.
+Health Essentials reads data on your watch to display the time, date and available measurements. These may include recent heart rate, average resting heart rate, stress, Body Battery, step count and your latest available sleep score. The readings depend on the watch, the available data and your selected view.
 
 The watch face processes these readings in memory on your watch. It keeps no health records, makes no network requests and sends no readings to the developer or third parties. It has no advertising, tracking or analytics. No account with us is required.
 
@@ -14,7 +14,7 @@ For questions, use **Contact Developer** on the Health Essentials listing in the
 
 ## Norsk · Personvern
 
-Health Essentials leser data på klokken for å vise klokkeslett, dato og tilgjengelige målinger. Det kan være siste puls, gjennomsnittlig hvilepuls over sju dager, stress, Body Battery, antall skritt og siste tilgjengelige søvnscore. Hvilke målinger som vises, avhenger av klokken, datagrunnlaget og visningen du har valgt.
+Health Essentials leser data på klokken for å vise klokkeslett, dato og tilgjengelige målinger. Det kan være siste puls, gjennomsnittlig hvilepuls, stress, Body Battery, antall skritt og siste tilgjengelige søvnscore. Hvilke målinger som vises, avhenger av klokken, datagrunnlaget og visningen du har valgt.
 
 Urskiven behandler målingene i minnet på klokken. Den lagrer ingen helsehistorikk, bruker ingen nettverkstjenester og sender ingen målinger til utvikleren eller andre. Den inneholder ingen reklame, sporing eller analyseverktøy. Du trenger ingen konto hos oss.
 
@@ -24,7 +24,7 @@ Har du spørsmål, kan du velge **Kontakt utvikleren** på siden for Health Esse
 
 ## Deutsch · Datenschutz
 
-Health Essentials liest Daten auf deiner Uhr, um Uhrzeit, Datum und verfügbare Messwerte anzuzeigen. Dazu gehören die zuletzt gemessene Herzfrequenz, der durchschnittliche Ruhepuls der letzten sieben Tage, Stress, Body Battery, Schritte und der letzte verfügbare Schlafscore. Die Werte hängen von der Uhr, den verfügbaren Daten und der gewählten Ansicht ab.
+Health Essentials liest Daten auf deiner Uhr, um Uhrzeit, Datum und verfügbare Messwerte anzuzeigen. Dazu gehören die zuletzt gemessene Herzfrequenz, der durchschnittliche Ruhepuls, Stress, Body Battery, Schritte und der letzte verfügbare Schlafscore. Die Werte hängen von der Uhr, den verfügbaren Daten und der gewählten Ansicht ab.
 
 Das Zifferblatt verarbeitet diese Werte im Arbeitsspeicher der Uhr. Es speichert keinen Gesundheitsverlauf, nutzt keine Netzwerkdienste und sendet keine Messwerte an den Entwickler oder an Dritte. Es gibt keine Werbung, kein Tracking und keine Analysefunktionen. Ein Konto bei uns ist nicht erforderlich.
 
@@ -34,7 +34,7 @@ Bei Fragen kannst du uns über die Entwicklerkontaktfunktion auf der Seite von H
 
 ## Français · Confidentialité
 
-Health Essentials lit les données de votre montre pour afficher l’heure, la date et les mesures disponibles. Celles-ci peuvent inclure la dernière fréquence cardiaque mesurée, la fréquence cardiaque moyenne au repos sur sept jours, le stress, le niveau de Body Battery, les pas et le dernier score de sommeil disponible. Les valeurs dépendent de la montre, des données disponibles et de la vue choisie.
+Health Essentials lit les données de votre montre pour afficher l’heure, la date et les mesures disponibles. Celles-ci peuvent inclure la dernière fréquence cardiaque mesurée, la fréquence cardiaque moyenne au repos, le stress, le niveau de Body Battery, les pas et le dernier score de sommeil disponible. Les valeurs dépendent de la montre, des données disponibles et de la vue choisie.
 
 Le cadran traite ces mesures dans la mémoire vive de la montre. Il ne conserve aucun historique de santé, n’utilise aucun service réseau et ne transmet aucune mesure au développeur ni à des tiers. Il ne contient ni publicité, ni suivi, ni outil d’analyse. Vous n’avez pas besoin de créer un compte chez nous.
 
@@ -44,7 +44,7 @@ Pour toute question, contactez le développeur depuis la page de Health Essentia
 
 ## Español · Privacidad
 
-Health Essentials lee datos del reloj para mostrar la hora, la fecha y las mediciones disponibles. Pueden incluir la última frecuencia cardiaca medida, la frecuencia cardiaca media en reposo de los últimos siete días, el estrés, Body Battery, los pasos y la última puntuación de sueño disponible. Los valores dependen del reloj, de los datos disponibles y de la vista elegida.
+Health Essentials lee datos del reloj para mostrar la hora, la fecha y las mediciones disponibles. Pueden incluir la última frecuencia cardiaca medida, la frecuencia cardiaca media en reposo, el estrés, Body Battery, los pasos y la última puntuación de sueño disponible. Los valores dependen del reloj, de los datos disponibles y de la vista elegida.
 
 La esfera procesa las mediciones en la memoria del reloj. No guarda un historial de salud, no utiliza servicios de red ni envía mediciones al desarrollador o a terceros. No incluye publicidad, seguimiento ni herramientas de análisis. No necesitas una cuenta con nosotros.
 
@@ -54,7 +54,7 @@ Si tienes preguntas, contacta con el desarrollador desde la ficha de Health Esse
 
 ## Italiano · Privacy
 
-Health Essentials legge i dati sull’orologio per mostrare l’ora, la data e le misurazioni disponibili. Queste possono includere l’ultima frequenza cardiaca rilevata, la frequenza cardiaca media a riposo degli ultimi sette giorni, lo stress, Body Battery, i passi e l’ultimo punteggio del sonno disponibile. I valori dipendono dall’orologio, dai dati disponibili e dalla vista scelta.
+Health Essentials legge i dati sull’orologio per mostrare l’ora, la data e le misurazioni disponibili. Queste possono includere l’ultima frequenza cardiaca rilevata, la frequenza cardiaca media a riposo, lo stress, Body Battery, i passi e l’ultimo punteggio del sonno disponibile. I valori dipendono dall’orologio, dai dati disponibili e dalla vista scelta.
 
 Il quadrante elabora le misurazioni nella memoria dell’orologio. Non conserva una cronologia sanitaria, non usa servizi di rete e non trasmette misurazioni allo sviluppatore o a terzi. Non include pubblicità, tracciamento o strumenti di analisi. Non occorre creare un account presso di noi.
 
