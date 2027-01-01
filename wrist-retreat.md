@@ -22,6 +22,8 @@ Klokka kan synkronisere aktiviteten til Garmin Connect. Synlighet og deling føl
 
 Med **Økttall** på bruker Wrist Retreat klokkens sensorer (`Sensor`) til å lese puls og tiden mellom hjerteslagene.
 
+I hovedmenyen og «Dagens tanke» starter appen verken sensormålinger eller aktivitetsopptak.
+
 **Før start i 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) når du ser et programkort, også når appen åpner på et slikt kort. Det samme gjelder når du velger pusteøvelse eller fokus og under nedtellingen. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
 
 **Under økten i 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
@@ -61,6 +63,8 @@ Your watch may sync the activity to Garmin Connect. Your Garmin settings control
 **Session stats** are on by default for new installations of version 1.1.0. In version 1.0.0 they are off by default. Upgrading preserves your saved setting, including an earlier off setting. You can turn the feature off or on in **Settings → Session stats**. This does not affect Garmin activity recording.
 
 With **Session stats** on, Wrist Retreat uses the watch’s sensors (`Sensor`) to read heart rate and the intervals between heartbeats.
+
+The app does not start any sensor readings or activity recordings in the main menu or in Daily thought.
 
 **Before a session in 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) when you view a programme card, including when the app opens on one. This can also happen while you choose a breathing exercise or focus, and during the countdown. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
 
