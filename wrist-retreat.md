@@ -24,7 +24,7 @@ Med **Økttall** på bruker Wrist Retreat klokkens sensorer (`Sensor`) til å le
 
 I hovedmenyen og «Dagens tanke» starter appen verken sensormålinger eller aktivitetsopptak.
 
-**Før start i 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) når du ser et programkort, også når appen åpner på et slikt kort. Det samme gjelder når du velger pusteøvelse eller fokus og under nedtellingen. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
+**Før start i 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) mens du velger meditasjon eller pusteøvelse, endrer øktvalg eller venter på at nedtellingen skal gå ut. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
 
 **Under økten i 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
 
@@ -36,7 +36,9 @@ Appen behandler målingene i minnet på klokka og tømmer resultatene når du g�
 
 Appen bruker lokal dato og tid til dagens innhold, forslag til pusterytme og statistikk. Den leser klokkens innstillinger for lyd, vibrasjon og «Ikke forstyrr».
 
-Wrist Retreat lagrer innstillinger, egen pusterytme, favoritter, fremdrift i minikurset og en eventuell uferdig økt lokalt på klokka. Statistikken inneholder antall fullførte økter, totalt antall minutter, datoen for siste fullførte økt, minutter per dag de siste sju dagene og opplysninger om rekken og rekorden din. Å skjule rekken sletter ikke historikken.
+Wrist Retreat lagrer innstillingene dine og en eventuell uferdig økt på klokka. Det omfatter blant annet valgt meditasjon, varighet, intervall mellom påminnelser og egen pusterytme. Tidligere versjoner kan ha lagret favoritter og fremdrift i minikurset. Disse opplysningene kan fortsatt ligge på klokka etter oppgradering. Den nye menyen bruker dem ikke.
+
+Statistikken inneholder antall fullførte økter, totalt antall minutter, datoen for siste fullførte økt, minutter per dag de siste sju dagene og opplysninger om rekken og rekorden din. Å skjule rekken sletter ikke historikken.
 
 ### Deling og kontakt
 
@@ -66,7 +68,7 @@ With **Session stats** on, Wrist Retreat uses the watch’s sensors (`Sensor`) t
 
 The app does not start any sensor readings or activity recordings in the main menu or in Daily thought.
 
-**Before a session in 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) when you view a programme card, including when the app opens on one. This can also happen while you choose a breathing exercise or focus, and during the countdown. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
+**Before a session in 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) while you choose a meditation or breathing exercise, adjust session options or wait for the countdown to finish. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
 
 **During a session in 1.1.0**, you can see heart rate, estimated HRV, stress and breathing rate when available. Garmin measures breathing rate in breaths per minute. The rhythm you choose for the exercise only controls the breathing guide.
 
@@ -78,7 +80,9 @@ The app processes the readings in watch memory and clears the results when you l
 
 The app uses the local date and time for daily content, suggested breathing rhythms and statistics. It reads your watch settings for sound, vibration and Do Not Disturb.
 
-Wrist Retreat saves your preferences, custom breathing rhythm, favourites, mini course progress and any unfinished session locally on your watch. For practice history, it stores total completed sessions and minutes, the date of your last completed session, minutes per day for the past seven days and information about your streak and personal best. Hiding the streak keeps your history intact.
+Wrist Retreat saves your settings and any unfinished session on your watch. Settings include your chosen meditation, duration, reminder interval and custom breathing rhythm. Earlier versions may have saved favourites and mini course progress. These details may remain on your watch after an update. The new menu does not use them.
+
+For practice history, it stores total completed sessions and minutes, the date of your last completed session, minutes per day for the past seven days and information about your streak and personal best. Hiding the streak keeps your history intact.
 
 ### Sharing and contact
 
