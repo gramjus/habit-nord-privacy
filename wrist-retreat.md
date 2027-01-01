@@ -36,7 +36,7 @@ Appen behandler målingene i minnet på klokka og tømmer resultatene når du g�
 
 ### Opplysninger på klokka
 
-Appen bruker lokal dato og tid til dagens innhold, forslag til pusterytme og statistikk. Den leser klokkens innstillinger for lyd, vibrasjon og «Ikke forstyrr».
+Appen bruker lokal dato og tid til dagens innhold, forslag til pusterytme og statistikk. Den leser klokkens innstillinger for lyd, vibrasjon og «Ikke forstyrr». Fra versjon 1.1.1 kan appen også sjekke om skjermen krever vern mot innbrenning. Den bruker dette til å styre baklyset under økten. Valgene for baklys og pustevibrasjon lagres på klokka.
 
 Fra versjon 1.1.0 sjekker appen klokkemodell og Connect IQ-versjon for å velge aktivitetstype. På første generasjon MARQ Athlete kan klokka lagre ett ja/nei-svar om den klarte å starte et meditasjonsopptak. Dette hjelper appen å unngå gjentatte feil. Svaret blir på klokka og inneholder ingen helsedata.
 
@@ -84,7 +84,7 @@ The app processes the readings in watch memory and clears the results when you l
 
 ### Information on your watch
 
-The app uses the local date and time for daily content, suggested breathing rhythms and statistics. It reads your watch settings for sound, vibration and Do Not Disturb.
+The app uses the local date and time for daily content, suggested breathing rhythms and statistics. It reads your watch settings for sound, vibration and Do Not Disturb. From version 1.1.1, the app may also check whether the display requires burn-in protection to manage the backlight during a session. It saves your backlight and breath cue preferences on the watch.
 
 From version 1.1.0, the app checks your watch model and Connect IQ version to choose an activity type. On the first-generation MARQ Athlete, it may store a yes or no value indicating whether the watch could start a meditation recording. This helps prevent repeated errors. The value stays on your watch and contains no health data.
 
