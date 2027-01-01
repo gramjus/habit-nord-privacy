@@ -36,6 +36,8 @@ Appen behandler målingene i minnet på klokka og tømmer resultatene når du g�
 
 Appen bruker lokal dato og tid til dagens innhold, forslag til pusterytme og statistikk. Den leser klokkens innstillinger for lyd, vibrasjon og «Ikke forstyrr».
 
+I versjon 1.1.0 sjekker appen klokkemodell og Connect IQ-versjon for å velge aktivitetstype. På første generasjon MARQ Athlete kan klokka lagre ett ja/nei-svar om den klarte å starte et meditasjonsopptak. Dette hjelper appen å unngå gjentatte feil. Svaret blir på klokka og inneholder ingen helsedata.
+
 Wrist Retreat lagrer innstillingene dine og en eventuell uferdig økt på klokka. Det omfatter blant annet sist valgte meditasjon, øvelse, pusterytme og varighet, intervallet mellom påminnelser og en eventuell egen pusterytme. Tidligere versjoner kan ha lagret favoritter og fremdrift i minikurset. Disse opplysningene kan fortsatt ligge på klokka etter oppgradering. Den nye menyen bruker dem ikke.
 
 Statistikken inneholder antall fullførte økter, totalt antall minutter, datoen for siste fullførte økt, minutter per dag de siste sju dagene og opplysninger om rekken og rekorden din. Å skjule rekken sletter ikke historikken.
@@ -79,6 +81,8 @@ The app processes the readings in watch memory and clears the results when you l
 ### Information on your watch
 
 The app uses the local date and time for daily content, suggested breathing rhythms and statistics. It reads your watch settings for sound, vibration and Do Not Disturb.
+
+In version 1.1.0, the app checks your watch model and Connect IQ version to choose an activity type. On the first-generation MARQ Athlete, it may store a yes or no value indicating whether the watch could start a meditation recording. This helps prevent repeated errors. The value stays on your watch and contains no health data.
 
 Wrist Retreat saves your settings and any unfinished session on your watch. Settings include the last meditation, exercise, breathing rhythm and duration you selected, the reminder interval and any custom breathing rhythm. Earlier versions may have saved favourites and mini course progress. These details may remain on your watch after an update. The new menu does not use them.
 
