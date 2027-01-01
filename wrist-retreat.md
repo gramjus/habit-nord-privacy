@@ -36,7 +36,7 @@ Appen behandler målingene i minnet på klokka og tømmer resultatene når du g�
 
 Appen bruker lokal dato og tid til dagens innhold, forslag til pusterytme og statistikk. Den leser klokkens innstillinger for lyd, vibrasjon og «Ikke forstyrr».
 
-Wrist Retreat lagrer innstillingene dine og en eventuell uferdig økt på klokka. Det omfatter blant annet valgt meditasjon, varighet, intervall mellom påminnelser og egen pusterytme. Tidligere versjoner kan ha lagret favoritter og fremdrift i minikurset. Disse opplysningene kan fortsatt ligge på klokka etter oppgradering. Den nye menyen bruker dem ikke.
+Wrist Retreat lagrer innstillingene dine og en eventuell uferdig økt på klokka. Det omfatter blant annet sist valgte meditasjon, øvelse, pusterytme og varighet, intervallet mellom påminnelser og en eventuell egen pusterytme. Tidligere versjoner kan ha lagret favoritter og fremdrift i minikurset. Disse opplysningene kan fortsatt ligge på klokka etter oppgradering. Den nye menyen bruker dem ikke.
 
 Statistikken inneholder antall fullførte økter, totalt antall minutter, datoen for siste fullførte økt, minutter per dag de siste sju dagene og opplysninger om rekken og rekorden din. Å skjule rekken sletter ikke historikken.
 
@@ -80,7 +80,7 @@ The app processes the readings in watch memory and clears the results when you l
 
 The app uses the local date and time for daily content, suggested breathing rhythms and statistics. It reads your watch settings for sound, vibration and Do Not Disturb.
 
-Wrist Retreat saves your settings and any unfinished session on your watch. Settings include your chosen meditation, duration, reminder interval and custom breathing rhythm. Earlier versions may have saved favourites and mini course progress. These details may remain on your watch after an update. The new menu does not use them.
+Wrist Retreat saves your settings and any unfinished session on your watch. Settings include the last meditation, exercise, breathing rhythm and duration you selected, the reminder interval and any custom breathing rhythm. Earlier versions may have saved favourites and mini course progress. These details may remain on your watch after an update. The new menu does not use them.
 
 For practice history, it stores total completed sessions and minutes, the date of your last completed session, minutes per day for the past seven days and information about your streak and personal best. Hiding the streak keeps your history intact.
 
