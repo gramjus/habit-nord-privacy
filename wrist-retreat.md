@@ -18,17 +18,19 @@ Klokka kan synkronisere aktiviteten til Garmin Connect. Synlighet og deling føl
 
 ### Valgfrie økttall
 
-**Økttall** er på ved ny installasjon av versjon 1.1.0. I versjon 1.0.0 er funksjonen av som standard. Ved oppgradering beholder du den lagrede innstillingen, også hvis den var av. Du kan slå funksjonen av eller på under **Innstillinger → Økttall**. Dette påvirker ikke Garmins aktivitetslagring.
+**Økttall** er på ved ny installasjon fra versjon 1.1.0. I versjon 1.0.0 er funksjonen av som standard. Ved oppgradering beholder du den lagrede innstillingen, også hvis den var av. Du kan slå funksjonen av eller på under **Innstillinger → Økttall**. Dette påvirker ikke Garmins aktivitetslagring.
 
 Med **Økttall** på bruker Wrist Retreat klokkens sensorer (`Sensor`) til å lese puls og tiden mellom hjerteslagene.
 
 I hovedmenyen og «Dagens tanke» starter appen verken sensormålinger eller aktivitetsopptak.
 
-**Før start i 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) mens du velger meditasjon eller pusteøvelse, endrer øktvalg eller venter på at nedtellingen skal gå ut. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
+**Før start fra versjon 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) mens du velger meditasjon eller pusteøvelse, endrer øktvalg eller venter på at nedtellingen skal gå ut. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
 
-**Under økten i 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
+**Under økten fra versjon 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
 
 **Etter økten** kan du se snittpuls, anslått HRV og siste stressnivå. Pauser holdes utenfor beregningene. HRV er appens eget RMSSD-estimat i millisekunder og krever minst ett minutt med tilstrekkelig signal. Stress er Garmins siste tilgjengelige verdi fra 0 til 100. Appen leser den fra klokka eller fra sensorhistorikken for det siste aktive minuttet (`SensorHistory`). Verdien viser ikke hvordan økten har påvirket stressnivået.
+
+**Fra versjon 1.1.1** kan appen prøve å hente slagintervaller på nytt hvis signalet uteblir. Tilgang til stressdata avhenger av klokkemodell. På første generasjon MARQ Athlete hopper butikkappen over stresshistorikken. En egen USB-test kan la deg be om en måling fra øktens siste minutt etter at aktiviteten er lagret. Det krever et eget valg og en bekreftelse på klokka.
 
 Appen behandler målingene i minnet på klokka og tømmer resultatene når du går ut av oppsummeringen eller lukker appen. Den legger ingen egne målefelt i aktiviteten. Garmin kan registrere egne målinger som beskrevet over. En økt som gjenopptas etter at appen har vært lukket, vises uten økttall.
 
@@ -36,7 +38,7 @@ Appen behandler målingene i minnet på klokka og tømmer resultatene når du g�
 
 Appen bruker lokal dato og tid til dagens innhold, forslag til pusterytme og statistikk. Den leser klokkens innstillinger for lyd, vibrasjon og «Ikke forstyrr».
 
-I versjon 1.1.0 sjekker appen klokkemodell og Connect IQ-versjon for å velge aktivitetstype. På første generasjon MARQ Athlete kan klokka lagre ett ja/nei-svar om den klarte å starte et meditasjonsopptak. Dette hjelper appen å unngå gjentatte feil. Svaret blir på klokka og inneholder ingen helsedata.
+Fra versjon 1.1.0 sjekker appen klokkemodell og Connect IQ-versjon for å velge aktivitetstype. På første generasjon MARQ Athlete kan klokka lagre ett ja/nei-svar om den klarte å starte et meditasjonsopptak. Dette hjelper appen å unngå gjentatte feil. Svaret blir på klokka og inneholder ingen helsedata.
 
 Wrist Retreat lagrer innstillingene dine og en eventuell uferdig økt på klokka. Det omfatter blant annet sist valgte meditasjon, øvelse, pusterytme og varighet, intervallet mellom påminnelser og en eventuell egen pusterytme. Tidligere versjoner kan ha lagret favoritter og fremdrift i minikurset. Disse opplysningene kan fortsatt ligge på klokka etter oppgradering. Den nye menyen bruker dem ikke.
 
@@ -64,17 +66,19 @@ Your watch may sync the activity to Garmin Connect. Your Garmin settings control
 
 ### Optional session stats
 
-**Session stats** are on by default for new installations of version 1.1.0. In version 1.0.0 they are off by default. Upgrading preserves your saved setting, including an earlier off setting. You can turn the feature off or on in **Settings → Session stats**. This does not affect Garmin activity recording.
+**Session stats** are on by default for new installations starting with version 1.1.0. In version 1.0.0 they are off by default. Upgrading preserves your saved setting, including an earlier off setting. You can turn the feature off or on in **Settings → Session stats**. This does not affect Garmin activity recording.
 
 With **Session stats** on, Wrist Retreat uses the watch’s sensors (`Sensor`) to read heart rate and the intervals between heartbeats.
 
 The app does not start any sensor readings or activity recordings in the main menu or in Daily thought.
 
-**Before a session in 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) while you choose a meditation or breathing exercise, adjust session options or wait for the countdown to finish. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
+**Before a session, starting with version 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) while you choose a meditation or breathing exercise, adjust session options or wait for the countdown to finish. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
 
-**During a session in 1.1.0**, you can see heart rate, estimated HRV, stress and breathing rate when available. Garmin measures breathing rate in breaths per minute. The rhythm you choose for the exercise only controls the breathing guide.
+**During a session, starting with version 1.1.0**, you can see heart rate, estimated HRV, stress and breathing rate when available. Garmin measures breathing rate in breaths per minute. The rhythm you choose for the exercise only controls the breathing guide.
 
 **After a session**, you can see average heart rate, estimated HRV and the latest stress level. The app excludes pauses from these calculations. HRV is the app’s own RMSSD estimate in milliseconds and requires at least one minute with sufficient data. Stress is Garmin’s latest available reading from 0 to 100. The app reads it from the watch or the sensor history for the most recent active minute (`SensorHistory`). This reading cannot tell you how the session affected your stress level.
+
+**From version 1.1.1**, the app may retry if it receives no beat intervals. Stress data depends on the watch model. The store app skips stress history on the first-generation MARQ Athlete. A separate USB test build may let you request a reading from the last minute of a session after the activity has been saved. This requires a separate choice and confirmation on your watch.
 
 The app processes the readings in watch memory and clears the results when you leave the summary or close the app. It adds no custom measurement fields to the activity. Garmin may record its own readings as described above. Sessions resumed after reopening the app have no sensor results.
 
@@ -82,7 +86,7 @@ The app processes the readings in watch memory and clears the results when you l
 
 The app uses the local date and time for daily content, suggested breathing rhythms and statistics. It reads your watch settings for sound, vibration and Do Not Disturb.
 
-In version 1.1.0, the app checks your watch model and Connect IQ version to choose an activity type. On the first-generation MARQ Athlete, it may store a yes or no value indicating whether the watch could start a meditation recording. This helps prevent repeated errors. The value stays on your watch and contains no health data.
+From version 1.1.0, the app checks your watch model and Connect IQ version to choose an activity type. On the first-generation MARQ Athlete, it may store a yes or no value indicating whether the watch could start a meditation recording. This helps prevent repeated errors. The value stays on your watch and contains no health data.
 
 Wrist Retreat saves your settings and any unfinished session on your watch. Settings include the last meditation, exercise, breathing rhythm and duration you selected, the reminder interval and any custom breathing rhythm. Earlier versions may have saved favourites and mini course progress. These details may remain on your watch after an update. The new menu does not use them.
 
