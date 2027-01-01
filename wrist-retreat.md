@@ -4,27 +4,29 @@
 
 ## Personvernerklæring
 
-Wrist Retreat er en meditasjonsapp for Garmin-klokker. Du kan bruke øvelsene uten å lagre en Garmin-aktivitet og uten økttall.
+Wrist Retreat er en meditasjonsapp for Garmin-klokker. **Fra versjon 1.1.0 lagrer klokka automatisk fullførte meditasjoner og pusteøkter som Garmin-aktiviteter.** Dette gjelder også «Pust 1 min». Lagringen kan ikke slås av. Det gjelder også etter oppgradering fra en testversjon der du valgte bort lagring.
 
-### Valgene dine
-
-I versjon 1.1.0 kan du ved første økt trykke START for å slå på **Lagre aktivitet** og **Økttall**. BACK starter økten uten å slå på disse funksjonene. Tidligere valg for Økttall beholdes hvis du takker nei. Klokka husker valget. Du kan endre hvert valg separat i Innstillinger. I versjon 1.0.0 er Økttall et eget valg som er av i utgangspunktet, og appen oppretter ingen Garmin-aktiviteter.
+Versjon 1.0.0 oppretter ingen Garmin-aktiviteter.
 
 ### Lagring hos Garmin
 
-Med **Lagre aktivitet** på bruker appen Garmins opptaksfunksjon (`Fit`). Når tiden er ute, ber appen klokka lagre aktiviteten. Den kan inneholde aktivitetstype, dato, tidspunkt, varighet, puls og andre målinger som Garmin registrerer. Det gjelder også når Økttall er av. Appen bruker ikke GPS. Klokka kan synkronisere aktiviteten til Garmin Connect. Synlighet og deling følger innstillingene dine hos Garmin.
+Wrist Retreat starter Garmins opptaksfunksjon (`Fit`) idet selve økten begynner. Når tiden er ute, ber appen klokka lagre aktiviteten. Den kan inneholde aktivitetstype, dato, tidspunkt, varighet, **puls selv om Økttall er av** og andre målinger som Garmin registrerer. Appen bruker ikke GPS.
 
-Avbryter du økten i appen, forkastes opptaket. Fortsetter du en uferdig økt etter at appen har vært lukket, opprettes ingen ny aktivitet for resten av økten. Du kan slette en aktivitet på klokka og i Garmin Connect. Å slå av funksjonen eller avinstallere appen sletter ikke tidligere lagrede aktiviteter.
+Når du setter økten på pause, stopper opptaket til du fortsetter. Avbryter du økten i appen, forkastes opptaket. Hvis du fortsetter en uferdig økt etter å ha åpnet appen på nytt, kan bare tidtakeren fortsette. Appen lagrer ingen delvis aktivitet. Oppsummeringen viser om klokka lagret aktiviteten, om lagringen mislyktes eller om bare tidtakeren var i bruk.
+
+Klokka kan synkronisere aktiviteten til Garmin Connect. Synlighet og deling følger innstillingene dine hos Garmin. Du kan slette aktiviteter på klokka og i Garmin Connect. Aktiviteter du har lagret, blir værende selv om du avinstallerer appen.
 
 ### Valgfrie økttall
 
+**Økttall** er på ved ny installasjon av versjon 1.1.0. I versjon 1.0.0 er funksjonen av som standard. Ved oppgradering beholder du den lagrede innstillingen, også hvis den var av. Du kan slå funksjonen av eller på under **Innstillinger → Økttall**. Dette påvirker ikke Garmins aktivitetslagring.
+
 Med **Økttall** på bruker Wrist Retreat klokkens sensorer (`Sensor`) til å lese puls og tiden mellom hjerteslagene.
 
-**Før start i 1.1.0** kan appen sjekke pulsen og signalet for pulsvariasjon (HRV) mens du velger et program eller gjør deg klar. Appen forkaster disse prøvene før økten starter. Garmin-opptaket starter først når selve økten begynner, hvis du har valgt å lagre aktiviteten.
+**Før start i 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) når du ser et programkort, også når appen åpner på et slikt kort. Det samme gjelder når du velger pusteøvelse eller fokus og under nedtellingen. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
 
 **Under økten i 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
 
-**Etter økten** kan du se snittpuls, anslått HRV og siste stressnivå. Appen bruker bare aktive deler av økten til å beregne snittpuls og HRV. HRV er appens eget RMSSD-estimat i millisekunder og krever minst ett minutt med tilstrekkelig signal. Stress er Garmins siste tilgjengelige verdi fra 0 til 100. Appen leser den fra klokka eller fra sensorhistorikken for det siste aktive minuttet (`SensorHistory`). Verdien viser ikke hvordan økten har påvirket stressnivået.
+**Etter økten** kan du se snittpuls, anslått HRV og siste stressnivå. Pauser holdes utenfor beregningene. HRV er appens eget RMSSD-estimat i millisekunder og krever minst ett minutt med tilstrekkelig signal. Stress er Garmins siste tilgjengelige verdi fra 0 til 100. Appen leser den fra klokka eller fra sensorhistorikken for det siste aktive minuttet (`SensorHistory`). Verdien viser ikke hvordan økten har påvirket stressnivået.
 
 Appen behandler målingene i minnet på klokka og tømmer resultatene når du går ut av oppsummeringen eller lukker appen. Den legger ingen egne målefelt i aktiviteten. Garmin kan registrere egne målinger som beskrevet over. En økt som gjenopptas etter at appen har vært lukket, vises uten økttall.
 
@@ -42,27 +44,29 @@ Bruk «Kontakt utvikleren» på siden for Wrist Retreat i Connect IQ Store hvis 
 
 ## Privacy policy
 
-Wrist Retreat is a meditation app for Garmin watches. You can use the exercises without saving a Garmin activity or viewing session stats.
+Wrist Retreat is a meditation app for Garmin watches. **From version 1.1.0, your watch automatically saves completed meditation and breathing sessions as Garmin activities.** This includes “Breathe 1 min”. You cannot turn off saving. This also applies if you opted out of saving in an earlier test version.
 
-### Your choices
-
-In version 1.1.0, press START when prompted at your first session to enable **Save activity** and **Session stats**. BACK starts the session without enabling either feature. If you decline, an existing Session stats preference is preserved. Your watch remembers your choice. You can change each option separately in Settings. Version 1.0.0 offers optional Session stats, off by default, and creates no Garmin activities.
+Version 1.0.0 creates no Garmin activities.
 
 ### Activity storage with Garmin
 
-With **Save activity** enabled, the app uses Garmin’s recording feature (`Fit`). When the timer finishes, the app asks the watch to save the activity. It may contain the activity type, date, time, duration, heart rate and other measurements recorded by Garmin. This also applies when Session stats are off. The app does not use GPS. Your watch may sync the activity to Garmin Connect. Your Garmin settings control visibility and sharing.
+Wrist Retreat starts Garmin’s recording feature (`Fit`) when the session itself begins. When the timer finishes, the app asks your watch to save the activity. It may include the activity type, date, time, duration, **heart rate even when Session stats are off** and other measurements recorded by Garmin. The app does not use GPS.
 
-If you cancel a session in the app, the recording is discarded. If you resume an unfinished session after the app has closed, no new activity is created for the remaining time. You can delete an activity on the watch and in Garmin Connect. Turning off recording or uninstalling the app does not delete activities already saved.
+Pausing the session pauses recording until you resume. Cancelling a session in the app discards the recording. If you resume an unfinished session after reopening the app, only the timer can continue. The app saves no partial activity. The summary shows whether your watch saved the activity, saving failed or only the timer ran.
+
+Your watch may sync the activity to Garmin Connect. Your Garmin settings control visibility and sharing. You can delete activities on the watch and in Garmin Connect. Uninstalling the app leaves saved activities in place.
 
 ### Optional session stats
 
+**Session stats** are on by default for new installations of version 1.1.0. In version 1.0.0 they are off by default. Upgrading preserves your saved setting, including an earlier off setting. You can turn the feature off or on in **Settings → Session stats**. This does not affect Garmin activity recording.
+
 With **Session stats** on, Wrist Retreat uses the watch’s sensors (`Sensor`) to read heart rate and the intervals between heartbeats.
 
-**Before a session in 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) as you browse programmes or get ready. The app discards these readings before the session starts. If you choose to save the activity, Garmin recording begins when the session itself starts.
+**Before a session in 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) when you view a programme card, including when the app opens on one. This can also happen while you choose a breathing exercise or focus, and during the countdown. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
 
 **During a session in 1.1.0**, you can see heart rate, estimated HRV, stress and breathing rate when available. Garmin measures breathing rate in breaths per minute. The rhythm you choose for the exercise only controls the breathing guide.
 
-**After a session**, you can see average heart rate, estimated HRV and the latest stress level. The app uses only active parts of the session to calculate average heart rate and HRV. HRV is the app’s own RMSSD estimate in milliseconds and requires at least one minute with sufficient data. Stress is Garmin’s latest available reading from 0 to 100. The app reads it from the watch or the sensor history for the most recent active minute (`SensorHistory`). This reading cannot tell you how the session affected your stress level.
+**After a session**, you can see average heart rate, estimated HRV and the latest stress level. The app excludes pauses from these calculations. HRV is the app’s own RMSSD estimate in milliseconds and requires at least one minute with sufficient data. Stress is Garmin’s latest available reading from 0 to 100. The app reads it from the watch or the sensor history for the most recent active minute (`SensorHistory`). This reading cannot tell you how the session affected your stress level.
 
 The app processes the readings in watch memory and clears the results when you leave the summary or close the app. It adds no custom measurement fields to the activity. Garmin may record its own readings as described above. Sessions resumed after reopening the app have no sensor results.
 
