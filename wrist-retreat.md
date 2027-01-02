@@ -10,11 +10,19 @@ Versjon 1.0.0 oppretter ingen Garmin-aktiviteter.
 
 ### Lagring hos Garmin
 
-Wrist Retreat starter Garmins opptaksfunksjon (`Fit`) idet selve økten begynner. Når tiden er ute, ber appen klokka lagre aktiviteten. Den kan inneholde aktivitetstype, dato, tidspunkt, varighet, **puls selv om Økttall er av** og andre målinger som Garmin registrerer. Appen bruker ikke GPS.
+Wrist Retreat starter Garmins opptaksfunksjon (`Fit`) idet selve økten begynner. Når tiden er ute eller du velger «Avslutt og lagre», ber appen klokka lagre aktiviteten. Den kan inneholde aktivitetstype, dato, tidspunkt, varighet, **puls selv om Økttall er av** og andre målinger som Garmin registrerer. Versjoner før 1.2.0 bruker ikke GPS.
 
-Når du setter økten på pause, stopper opptaket til du fortsetter. Avbryter du økten i appen, forkastes opptaket. Hvis du fortsetter en uferdig økt etter å ha åpnet appen på nytt, kan bare tidtakeren fortsette. Appen lagrer ingen delvis aktivitet. Oppsummeringen viser om klokka lagret aktiviteten, om lagringen mislyktes eller om bare tidtakeren var i bruk.
+Når du setter økten på pause, stopper opptaket til du fortsetter. Avbryter du en tidsbestemt økt i appen, forkastes opptaket. Hvis du fortsetter en uferdig økt etter å ha åpnet appen på nytt, kan bare tidtakeren fortsette. Appen lagrer ingen delvis aktivitet. Oppsummeringen viser om klokka lagret aktiviteten, om lagringen mislyktes eller om bare tidtakeren var i bruk.
 
 Klokka kan synkronisere aktiviteten til Garmin Connect. Synlighet og deling følger innstillingene dine hos Garmin. Du kan slette aktiviteter på klokka og i Garmin Connect. Aktiviteter du har lagret, blir værende selv om du avinstallerer appen.
+
+### Rolig gåtur og GPS fra versjon 1.2.0
+
+«Fri meditasjon» og «Rolig gåtur» har ingen forhåndsvalgt varighet. Du setter økten på pause og velger «Avslutt og lagre» for å fullføre. Klokka kan lagre også økter under ett minutt som Garmin-aktiviteter. Den lokale statistikken og rekken teller økter fra ett helt minutt.
+
+Wrist Retreat ber om tilgang til posisjon (`Positioning`) for «Rolig gåtur». Appen ber først om GPS når du velger **Start med GPS** og klokka har startet opptaket av gåturen. Den stopper forespørselen ved pause, avslutning eller lukking. Fortsetter du samme opptak, starter GPS igjen. Appen ber aldri om GPS i menyen, under meditasjon eller under pusteøvelser.
+
+Appen bruker posisjonsoppdateringene til å sjekke GPS-signalet og leser distanse fra klokka. Den lagrer ingen egen kopi av koordinatene. Garmin kan lagre ruten i aktiviteten og synkronisere den til Garmin Connect, også når «Økttall» er av. Svakt signal kan gi manglende rute eller unøyaktig distanse. Kartet kan vise hvor du starter og slutter. Sjekk hvem som kan se aktivitetene dine i Garmin Connect før du deler en tur.
 
 ### Valgfrie økttall
 
@@ -58,11 +66,19 @@ Version 1.0.0 creates no Garmin activities.
 
 ### Activity storage with Garmin
 
-Wrist Retreat starts Garmin’s recording feature (`Fit`) when the session itself begins. When the timer finishes, the app asks your watch to save the activity. It may include the activity type, date, time, duration, **heart rate even when Session stats are off** and other measurements recorded by Garmin. The app does not use GPS.
+Wrist Retreat starts Garmin’s recording feature (`Fit`) when the session itself begins. When the timer finishes or you select “Finish & save”, the app asks your watch to save the activity. It may include the activity type, date, time, duration, **heart rate even when Session stats are off** and other measurements recorded by Garmin. Versions before 1.2.0 do not use GPS.
 
-Pausing the session pauses recording until you resume. Cancelling a session in the app discards the recording. If you resume an unfinished session after reopening the app, only the timer can continue. The app saves no partial activity. The summary shows whether your watch saved the activity, saving failed or only the timer ran.
+Pausing the session pauses recording until you resume. Cancelling a timed session in the app discards the recording. If you resume an unfinished session after reopening the app, only the timer can continue. The app saves no partial activity. The summary shows whether your watch saved the activity, saving failed or only the timer ran.
 
 Your watch may sync the activity to Garmin Connect. Your Garmin settings control visibility and sharing. You can delete activities on the watch and in Garmin Connect. Uninstalling the app leaves saved activities in place.
+
+### Mindful Walk and GPS from version 1.2.0
+
+Free meditation and Mindful Walk have no preset duration. Pause and select “Finish & save” to complete the session. Garmin can save activities shorter than one minute. Local statistics and streaks count sessions of at least one full minute.
+
+Wrist Retreat requests location permission (`Positioning`) for Mindful Walk. The app requests GPS only after you select **Start GPS** and the watch starts recording your walk. The app stops requesting location when you pause, finish or close the app. Resuming the same recording restarts GPS. Wrist Retreat never requests GPS in menus, meditation or breathing exercises.
+
+The app uses location updates to check GPS signal quality and reads distance from your watch. It keeps no separate copy of your coordinates. Garmin may store the route in the activity and sync it to Garmin Connect, even with Session stats off. A weak signal may leave gaps in your route or affect distance accuracy. A map can reveal where you started and ended your walk. Check activity visibility in Garmin Connect before sharing a walk.
 
 ### Optional session stats
 
