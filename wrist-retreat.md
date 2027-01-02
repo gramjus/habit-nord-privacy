@@ -36,9 +36,11 @@ I hovedmenyen og «Dagens tanke» starter appen verken sensormålinger eller akt
 
 **Under økten fra versjon 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
 
-**Etter økten** kan du se snittpuls, anslått HRV og siste stressnivå. Pauser holdes utenfor beregningene. HRV er appens eget RMSSD-estimat i millisekunder og krever minst ett minutt med tilstrekkelig signal. Stress er Garmins siste tilgjengelige verdi fra 0 til 100. Appen leser den fra klokka eller fra sensorhistorikken for det siste aktive minuttet (`SensorHistory`). Verdien viser ikke hvordan økten har påvirket stressnivået.
+**Etter økten** kan du se snittpuls, anslått HRV og siste stressnivå når disse målingene finnes. Fra versjon 1.2.0 kan du åpne tallene med DOWN etter meditasjon. Pauser holdes utenfor beregningene. HRV er appens eget RMSSD-estimat i millisekunder og krever minst ett minutt med tilstrekkelig signal. Stress er Garmins siste tilgjengelige verdi fra 0 til 100. Appen leser den fra klokka eller fra sensorhistorikken for det siste aktive minuttet (`SensorHistory`). Verdien viser ikke hvordan økten har påvirket stressnivået.
 
-**Fra versjon 1.1.1** kan appen prøve å hente slagintervaller på nytt hvis signalet uteblir. Tilgang til stressdata avhenger av klokkemodell. På første generasjon MARQ Athlete hopper butikkappen over stresshistorikken. En egen USB-test kan la deg be om en måling fra øktens siste minutt etter at aktiviteten er lagret. Det krever et eget valg og en bekreftelse på klokka.
+**Fra versjon 1.2.0** kan Wrist Retreat holde håndleddssensoren i gang fra forberedelsen til økten. Ved start forkaster appen målingene fra forberedelsen og nullstiller beregningen. Hvis klokka ikke sender slagintervaller, kan appen gjøre flere forsøk med pauser mellom. Den beregner aldri HRV eller stress fra pulstallet alene.
+
+Stress vises bare når Garmin leverer en gyldig verdi. På første generasjon MARQ Athlete leser appen ikke stresshistorikk. Enkelte eldre USB-testutgaver hadde en valgfri kontroll etter lagring. Den er fjernet fra testpakke 21.
 
 Appen behandler målingene i minnet på klokka og tømmer resultatene når du går ut av oppsummeringen eller lukker appen. Den legger ingen egne målefelt i aktiviteten. Garmin kan registrere egne målinger som beskrevet over. En økt som gjenopptas etter at appen har vært lukket, vises uten økttall.
 
@@ -92,9 +94,11 @@ The app does not start any sensor readings or activity recordings in the main me
 
 **During a session, starting with version 1.1.0**, you can see heart rate, estimated HRV, stress and breathing rate when available. Garmin measures breathing rate in breaths per minute. The rhythm you choose for the exercise only controls the breathing guide.
 
-**After a session**, you can see average heart rate, estimated HRV and the latest stress level. The app excludes pauses from these calculations. HRV is the app’s own RMSSD estimate in milliseconds and requires at least one minute with sufficient data. Stress is Garmin’s latest available reading from 0 to 100. The app reads it from the watch or the sensor history for the most recent active minute (`SensorHistory`). This reading cannot tell you how the session affected your stress level.
+**After a session**, you can see average heart rate, estimated HRV and the latest stress level when available. From version 1.2.0, press DOWN after meditation to view these readings. The app excludes pauses from these calculations. HRV is the app’s own RMSSD estimate in milliseconds and requires at least one minute with sufficient data. Stress is Garmin’s latest available reading from 0 to 100. The app reads it from the watch or the sensor history for the most recent active minute (`SensorHistory`). This reading cannot tell you how the session affected your stress level.
 
-**From version 1.1.1**, the app may retry if it receives no beat intervals. Stress data depends on the watch model. The store app skips stress history on the first-generation MARQ Athlete. A separate USB test build may let you request a reading from the last minute of a session after the activity has been saved. This requires a separate choice and confirmation on your watch.
+**From version 1.2.0**, Wrist Retreat may keep the wrist sensor running as you move from preparation to the session. The app discards the preparation readings and resets its calculations at the start of the session. If the watch does not send beat intervals, the app may retry several times with pauses between attempts. It never estimates HRV or stress from your heart rate alone.
+
+Stress is shown only when Garmin provides a valid reading. The app does not read stress history on the first-generation MARQ Athlete. Earlier USB test builds offered an optional check after saving. Test build 21 removes this check.
 
 The app processes the readings in watch memory and clears the results when you leave the summary or close the app. It adds no custom measurement fields to the activity. Garmin may record its own readings as described above. Sessions resumed after reopening the app have no sensor results.
 
