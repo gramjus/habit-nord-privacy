@@ -24,7 +24,7 @@ Med **Økttall** på bruker Wrist Retreat klokkens sensorer (`Sensor`) til å le
 
 I hovedmenyen og «Dagens tanke» starter appen verken sensormålinger eller aktivitetsopptak.
 
-**Før start fra versjon 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) mens du velger meditasjon eller pusteøvelse, endrer øktvalg eller venter på at nedtellingen skal gå ut. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
+**Før start fra versjon 1.1.0** kan appen sjekke puls og signal for pulsvariasjon (HRV) mens du velger meditasjon eller pusteøvelse, endrer øktvalg eller venter på at økten skal starte. Appen forkaster disse prøvene. Når økten starter, begynner en ny måling. Bare data fra selve økten inngår i snittpuls og HRV.
 
 **Under økten fra versjon 1.1.0** kan du se puls, anslått HRV, stress og pustefrekvens når klokka har data. Pustefrekvensen er Garmins måling i pust per minutt. Pusterytmen du velger i øvelsen, styrer bare veiledningen.
 
@@ -72,7 +72,7 @@ With **Session stats** on, Wrist Retreat uses the watch’s sensors (`Sensor`) t
 
 The app does not start any sensor readings or activity recordings in the main menu or in Daily thought.
 
-**Before a session, starting with version 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) while you choose a meditation or breathing exercise, adjust session options or wait for the countdown to finish. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
+**Before a session, starting with version 1.1.0**, the app can check your heart rate and the signal for heart rate variability (HRV) while you choose a meditation or breathing exercise, adjust session options or wait for the session to begin. The app discards these readings and starts measuring again when the session begins. Only readings from the session count towards average heart rate and HRV.
 
 **During a session, starting with version 1.1.0**, you can see heart rate, estimated HRV, stress and breathing rate when available. Garmin measures breathing rate in breaths per minute. The rhythm you choose for the exercise only controls the breathing guide.
 
